@@ -1,9 +1,9 @@
 cask "mezzotint" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.0"
-  sha256 arm:   "ce30972bfd0781452e16c9512c04b7ba45ad54f722d366bf7966f1e6ccfb4ce8",
-         intel: "6184f4257099d9dc1b16f2c497b29dd460d43baa48abaedc8a4ff81c33eb90ca"
+  version "0.3.0"
+  sha256 arm:   "ad51826322a9aa7380a266c8763234c4337aece463429b75cc1fe2e8772a20cb",
+         intel: "86216164a975d1d8ea1f82694c8885120e7c7f0a211d90cd97fa03983f2e30b2"
 
   url "https://github.com/TerrorSquad/mezzotint/releases/download/v#{version}/Mezzotint-#{version}-macos-#{arch}.zip"
   name "Mezzotint"
