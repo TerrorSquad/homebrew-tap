@@ -1,11 +1,8 @@
 cask "mezzotint" do
-  arch arm: "aarch64", intel: "x86_64"
+  version "0.5.0"
+  sha256 "941665826c9b24803ae36e4fb6b2c6b3f7d9d5608d1aaa7e0b4b7a072ab34d23"
 
-  version "0.4.0"
-  sha256 arm:   "20494f2171c2a047ca927b7a1e9b75016dedfd1d286b5453e555f2e3b84e151d",
-         intel: "8068c553c6b5fe153680270c2f792e6a30d353df571291ad232cd58e1757d638"
-
-  url "https://github.com/TerrorSquad/mezzotint/releases/download/v#{version}/Mezzotint-#{version}-macos-#{arch}.zip"
+  url "https://github.com/TerrorSquad/mezzotint/releases/download/v#{version}/Mezzotint-#{version}-macos-aarch64.zip"
   name "Mezzotint"
   desc "Browse, view and download image galleries"
   homepage "https://github.com/TerrorSquad/mezzotint"
@@ -16,6 +13,7 @@ cask "mezzotint" do
   end
 
   # Info.plist asks for macOS 11 (install.rs), older than any Homebrew supports: no minimum to state
+  depends_on arch: :arm64
   depends_on :macos
 
   app "Mezzotint.app"
