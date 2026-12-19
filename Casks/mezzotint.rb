@@ -1,6 +1,6 @@
 cask "mezzotint" do
-  version "0.14.0"
-  sha256 "b5baf88d295bb2906655dad932e3b9727a6d2f84a7b194a7ba1ee852b2b3af48"
+  version "0.15.0"
+  sha256 "37ea6d444a6149334fdd4d46d3bf63cfde7bded671eeff4a3d536638cef71078"
 
   url "https://github.com/TerrorSquad/mezzotint/releases/download/v#{version}/Mezzotint-#{version}-macos-aarch64.zip"
   name "Mezzotint"
